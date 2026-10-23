@@ -20,6 +20,8 @@ ifeq ($(TARGET_QCOM_SOC_FAMILY),)
             TARGET_QCOM_SOC_FAMILY := msm8953
         else ifneq ($(filter msm8956 msm8976%,$(TARGET_QCOM_SOC)),)
             TARGET_QCOM_SOC_FAMILY := msm8956
+        else ifneq ($(filter msm8994,$(TARGET_QCOM_SOC)),)
+            TARGET_QCOM_SOC_FAMILY := msm8994
         else ifneq ($(filter msm8998,$(TARGET_QCOM_SOC)),)
             TARGET_QCOM_SOC_FAMILY := msm8998
         else ifneq ($(filter sdm670 sdm710,$(TARGET_QCOM_SOC)),)
