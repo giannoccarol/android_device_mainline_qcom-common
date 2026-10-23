@@ -24,6 +24,9 @@
 - Qualcomm Snapdragon 626 `msm8953pro`
 - Qualcomm Snapdragon 632 `sdm632`
 
+### msm8994
+- Qualcomm Snapdragon 810 `msm8994`
+
 ### msm8998
 - Qualcomm Snapdragon 835 `msm8998`
 
