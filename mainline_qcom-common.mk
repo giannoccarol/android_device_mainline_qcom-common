@@ -41,8 +41,10 @@ PRODUCT_PACKAGES += \
     init.mainline.qcom.start_remoteproc.sh
 
 # Media
+ifneq ($(TARGET_PROVIDES_MEDIA_PROFILES),true)
 PRODUCT_PACKAGES += \
     media_profiles.xml
+endif
 
 # Mountpoint
 ifeq ($(SOONG_CONFIG_mainline_qcom_common_path_hardware_qcom_caf_common_is_absent),true)
