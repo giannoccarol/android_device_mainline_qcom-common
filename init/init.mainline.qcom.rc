@@ -51,11 +51,11 @@ on post-fs
 
 # Remoteproc
 on property:vendor.remoteproc.trigger_start=*
-    exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/sh /vendor/bin/init.mainline.qcom.start_remoteproc.sh ${vendor.remoteproc.trigger_start}
+    exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/init.mainline.qcom.start_remoteproc.sh ${vendor.remoteproc.trigger_start}
 
 on start_all_remoteproc
     trigger firmware_mounts_complete
-    exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/sh /vendor/bin/init.mainline.qcom.start_remoteproc.sh
+    exec u:r:vendor_start_remoteproc:s0 -- /vendor/bin/init.mainline.qcom.start_remoteproc.sh
 
 # Set SoC properties
 on property:vendor.qcom.soc.machine=*
